@@ -39,6 +39,7 @@ this will move vendors perscribed in the gulp task from your node modules into t
   * This will move the src files into a new build output dir (e.g. www or public) for http hosting, refresh and viewing shortly. 
 
 **Live Reload:**
+
 The live reload feature on this app, by default is hosted on port 35729.  For the most part this is inconsequential.  This was set up as such so that you will not need a browser plugin for the reload to happen.  More  [info on livereload here](http://livereload.com/).
 
 **Customizing Vendors:**
