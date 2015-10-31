@@ -29,16 +29,15 @@ Note, once you load the url, the website should be immediately available.  Check
   * once you have all teh npm packaes installed, that are listed on the package.json, your good.  they should end up in the project/expressBuilder/node_modules directory, you can now run the purposed application. 
 
 
-  * First do a build of vendors
-    `$ gulp compile-vendors`
-this will move vendors perscribed in the gulp task from your node modules into the vendor dir
+  * Now your in a position to add any new npm modules and adjust the tasks accordingly on the scaffold.  
 
-  * Now do a build from your source files
-    `$ gulp build`
+  * After editing any vendor tasks, do a build of vendors `$ gulp compile-vendors`.  This will move vendors perscribed in the gulp task from your node modules into the vendor dir
 
-  * This will move the src files into a new build output dir (e.g. www or public) for http hosting, refresh and viewing shortly. 
+  * Now do a build from your source files and test your changes `$ gulp build && gulp develop`.   
 
-* Now your in a position to add any new npm modules and adjust the tasks accordingly on the scaffold.  you might need an adjustment to your .gitignore file as well.  Then you can stash changes, branch the repo, pop the stash, then commit your changes as your version 1.  
+  * When you are satisfied with your changes, your are ready to version your readjusted scaffold, which becomes the base for your new custom app.
+
+    * Before you commit you might need an adjustment to your .gitignore file as well.  Then you can stash changes, branch the repo, pop the stash, then commit your changes as your version 1.  
 
 **Live Reload:**
 
