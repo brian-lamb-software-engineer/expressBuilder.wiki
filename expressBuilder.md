@@ -40,5 +40,5 @@ on the gulpfile will guide you on how to accomplish this.
 A word on the web application which is the actual output of this build: This
 is is a standard JavaScript / HTML5 specification client-side web ui.  The
 middle-ware of this web application is not just static templates, it contains
-a SOA web service which has an API (see controllers). A CRUD layer which acts
+an API web service (see controllers). A CRUD layer which acts
 on this API layer is included to help fast-track, as a full-suite.
