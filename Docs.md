@@ -6,7 +6,7 @@
 * Customizing DBMS
 * Customizing Template Engines
 
-* Adding new Routes:
+**Adding new Routes:**
 
 **Scaffolding:**
 
@@ -28,8 +28,8 @@ this will move vendors perscribed in the gulp task from your node modules into t
 
   * This will move the src files into a new build output dir (e.g. www or public) for http hosting, refresh and viewing shortly. 
 
-* Customizing Vendors:
+**Customizing Vendors:**
 
-* Customizing DBMS:
+**Customizing DBMS:**
 
-* Customizing Template Engines:
+**Customizing Template Engines:**
