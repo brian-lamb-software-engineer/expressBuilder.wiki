@@ -8,7 +8,7 @@
 
 * Adding new Routes:
 
-### Scaffolding:
+**Scaffolding:**
 
   * clone the repo
 
