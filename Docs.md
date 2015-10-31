@@ -28,7 +28,6 @@ Note, once you load the url, the website should be immediately available.  Check
 
   * once you have all teh npm packaes installed, that are listed on the package.json, your good.  they should end up in the project/expressBuilder/node_modules directory, you can now run the purposed application. 
 
-
   * Now your in a position to add any new npm modules and adjust the tasks accordingly on the scaffold.  
 
   * After editing any vendor tasks, do a build of vendors `$ gulp compile-vendors`.  This will move vendors perscribed in the gulp task from your node modules into the vendor dir
@@ -38,6 +37,7 @@ Note, once you load the url, the website should be immediately available.  Check
   * When you are satisfied with your changes, your are ready to version your readjusted scaffold, which becomes the base for your new custom app.
 
     * Before you commit you might need an adjustment to your .gitignore file as well.  Then you want to stash changes you made to the expressBuilder master branch `$ git stash save newExpressApp initial changes`, verify your branch is now clean `$ git status`, create a new branch for your changes `$ git checkout -b newExpressApp`, pop the stash, `$ git stash pop`, then add and commit your changes as your version 1 
+
   `$ git add. 
    $ git commit -m "
    initial commit of my newExpressApp
@@ -45,12 +45,22 @@ Note, once you load the url, the website should be immediately available.  Check
    -change1
    -change2"` 
 
+
 **Live Reload:**
 
 The live reload feature on this app, by default is hosted on port 35729.  For the most part this is inconsequential.  This was set up as such so that you will not need a browser plugin for the reload to happen.  More  [info on livereload here](http://livereload.com/).
 
+
 **Customizing Vendors:**
+
+* Vendors are the 3rd party open source modules that are added in by npm into your node_modules folder.  These vendors can then be processed by your tasker.  Look to the compile-vendors task to see examples of how to process them.  The destination should always be somewhere in the `paths.vendor` directory.  
+
 
 **Customizing DBMS:**
 
+* This is a new area, more to come. 
+
+
 **Customizing Template Engines:**
+
+* documentation needed here
