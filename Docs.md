@@ -4,13 +4,15 @@
 
 ### Instructions
 
-** Customizing Vendors:
+* * Customizing Vendors:
 
-** Customizing Database Management Systems:
+* * Customizing DBMS:
 
-** Customizing Database Management Systems:
+* * Customizing Template Engines:
 
-** Scaffolding:
+* * Customizing Template Engines:
+
+* * Scaffolding:
 
 * clone the repo
 
@@ -22,10 +24,10 @@
 
 
 * First do a build of vendors
-**  `$ gulp compile-vendors`
-**  this will move vendors perscribed in the gulp task from your node modules into the vendor dir
+`$ gulp compile-vendors`
+this will move vendors perscribed in the gulp task from your node modules into the vendor dir
 
 * Now do a build from your source files
-** `$ gulp build`
+`$ gulp build`
 
 * This will move the src files into a new build output dir (e.g. www or public) for http hosting, refresh and viewing shortly. 
