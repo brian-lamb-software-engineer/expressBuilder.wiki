@@ -43,4 +43,4 @@ middle-ware of this web application is not just static templates, it contains
 an API web service (see controllers). A CRUD layer which acts
 on this API layer is included to help fast-track, as a full-suite.
 
-Want to let expressBuilder set your stage?
+Want to try using expressBuilder to set your stage?
