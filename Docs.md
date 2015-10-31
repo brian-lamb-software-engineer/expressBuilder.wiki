@@ -41,8 +41,11 @@ Note, once you load the url, the website should be immediately available.  Check
   `$ git add. 
    $ git commit -m "
    initial commit of my newExpressApp
+
    -changelog:
+
    -change1
+
    -change2"` 
 
 **Live Reload:**
