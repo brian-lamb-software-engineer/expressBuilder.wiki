@@ -38,6 +38,8 @@ this will move vendors perscribed in the gulp task from your node modules into t
 
   * This will move the src files into a new build output dir (e.g. www or public) for http hosting, refresh and viewing shortly. 
 
+* Now your in a position to add any new npm modules and adjust the tasks accordingly on the scaffold.  you might need an adjustment to your .gitignore file as well.  Then you can stash changes, branch the repo, pop the stash, then commit your changes as your version 1.  
+
 **Live Reload:**
 
 The live reload feature on this app, by default is hosted on port 35729.  For the most part this is inconsequential.  This was set up as such so that you will not need a browser plugin for the reload to happen.  More  [info on livereload here](http://livereload.com/).
