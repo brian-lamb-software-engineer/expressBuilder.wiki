@@ -1,7 +1,10 @@
-Welcome to the expressBuilder wiki!
 
-Nice,this is great. expressBuilder
-A complete Node based web stack scaffold and development toolkit.
+
+# expressBuilder
+
+## A complete Node based web stack scaffold and development toolkit.
+
+**Welcome to the expressBuilder wiki! Nice,this is great. **
 
 Introducing the first official complete NEMM web bundle. The NEMM stack
 is based on Node.js server, Express.js framework, mongoDB and Mongoose ODM.
