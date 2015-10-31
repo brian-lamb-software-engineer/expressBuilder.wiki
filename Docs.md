@@ -1,12 +1,14 @@
-### TOC
+## TOC
 
-* Instructions
-
-### Instructions
+* Adding new Routes
+* Scaffolding
+* Customizing Vendors
+* Customizing DBMS
+* Customizing Template Engines
 
 * Adding new Routes:
 
-* Scaffolding:
+### Scaffolding:
 
   * clone the repo
 
