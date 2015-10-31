@@ -18,6 +18,12 @@ Note, once you load the url, the website should be immediately available.  Check
 
 **Adding new Routes:**
 
+* To add a new route, you will need to make atleast one of two adjustments. Routes go the client-side controllers, using Express `Router()`.  The routes are located in controller/. If your route uses a model, then you will need to add a `use()` statement for the model on the server-side server file. On this server file, you can also add static routes for your assets as well, which are also `use()` statements.   
+e.g. `app.use("/css", express.static(__dirname + '/css'));`
+
+Note - for a Single Page Application these reoutes can all be pointed to '/' and some adjustments can be made to res.redirect for those.  More on that later.  
+
+
 **Scaffolding:**
 
   * clone the repo
