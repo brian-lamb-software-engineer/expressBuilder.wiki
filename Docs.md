@@ -37,9 +37,9 @@ Note, once you load the url, the website should be immediately available.  Check
 
   * When you are satisfied with your changes, your are ready to version your readjusted scaffold, which becomes the base for your new custom app.
 
-    * Before you commit you might need an adjustment to your .gitignore file as well.  Then you want to stash changes you made to the expressBuilder master branch `git stash save newExpressApp initial changes`, verify your branch is now clean `git status`, create a new branch for your changes `git checkout -b newExpressApp`, pop the stash, `git stash pop`, then add and commit your changes as your version 1 
-  `git add. 
-   git commit -m "
+    * Before you commit you might need an adjustment to your .gitignore file as well.  Then you want to stash changes you made to the expressBuilder master branch `$ git stash save newExpressApp initial changes`, verify your branch is now clean `$ git status`, create a new branch for your changes `$ git checkout -b newExpressApp`, pop the stash, `$ git stash pop`, then add and commit your changes as your version 1 
+  `$ git add. 
+   $ git commit -m "
    initial commit of my newExpressApp
    -changelog:
    -change1
