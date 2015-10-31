@@ -59,7 +59,7 @@ The live reload feature on this app, by default is hosted on port 35729.  For th
 
 **Customizing Vendors:**
 
-* Vendors are the 3rd party open source modules that are added in by npm into your node_modules folder.  These vendors can then be processed by your tasker.  Look to the compile-vendors task to see examples of how to process them.  The destination should always be somewhere in the `paths.vendor` directory.  
+* Vendors are considered to be the 3rd party open source modules that are added in by npm into your node_modules folder, but arent tye type that are JS modules and directly required as such.  These can also be not only for JS, but other types of files as well, such as for css, fonts, etc..  These vendors can then be processed by your tasker.  Look to the compile-vendors task to see examples of how to process them.  The destination should always be somewhere in the `paths.vendor` directory.  
 
 
 **Customizing DBMS:**
