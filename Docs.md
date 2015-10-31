@@ -1,7 +1,8 @@
 ### TOC
 
-* Usage
-* Load in browser
+* Procurement
+* Launching / Load in browser
+* Task flow
 * Adding new Routes
 * Scaffolding
 * Live Reload
@@ -11,13 +12,22 @@
 
 ***
 
-**Usage**
+** Procurement **
 
-https://github.com/wolfdogg/expressBuilder/blob/master/README.md
-**Load in browser**
+Procurement  found here https://github.com/wolfdogg/expressBuilder/blob/master/README.md
+
+
+** Launching / Load in browser **
+
+ see launching here https://github.com/wolfdogg/expressBuilder/blob/master/README.md
  * Currently, the application is set to host its HTTP server on port 3000.  This means that you want to access the ip of the server, followed by the port number.  If you are developing all from on your local machine, it will he `http://localhost:3000 `or `http://127.0.0.1:3000`.  If your terminal to which your controlling this server is not on the local machine, then if you want to access the server from the local machine, you will need to use the ip address of the server, e.g. `http://10.1.4.234:3000`.  
 
 Note, once you load the url, the website should be immediately available.  Check the output if the terminal where you started it from either a gulp task command(gulp develop, gulp gls), or the www script file(./bin/www), or `npm start`. 
+
+
+** Task Flow **
+
+Task Flow  found here https://github.com/wolfdogg/expressBuilder/blob/master/README.md
 
 
 **Adding new Routes:**
