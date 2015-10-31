@@ -4,7 +4,12 @@
 
 ### Instructions
 
-**Scaffold Instructions:**
+** Customizing Vendors:**
+
+** Customizing Database Management Systems:**
+
+** Customizing Database Management Systems:**
+**Scaffolding:**
 * clone the repo
 
 * cd to cloned project dir in your terminal
