@@ -97,8 +97,7 @@ More later.  Until then, here's some DRAFT help:
 
 Generate certs
 
-`#create authority`
-
+#create authority
 `$ cd projects/expressBuilderSite`
 
 `$ openssl genrsa -out ca.key 2048`
@@ -107,21 +106,17 @@ Generate certs
 
 `$ openssl x509 -req -in ca.csr -out ca.crt -signkey ca.key`
 
-
-`#create server cert`
+#create server cert
 
 `$ openssl genrsa -des3 -out server.key 1024`
 
 `$ openssl req -new -key server.key -out server.csr`
 
 
-`#remove pasword`
-
+#remove pasword
 `$ cp server.key server.key.org`
-
 `$ openssl rsa -in server.key.org -out server.key`
 
 
-`#gen signed cert`
-
+#gen signed cert
 `$ openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt`
