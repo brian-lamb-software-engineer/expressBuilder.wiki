@@ -124,23 +124,41 @@ Generate certs
 `$ openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt`
 
 `var server,`
+
   `secureServer,`
+
   `app = require('../mmdb.js'),`
+
   `debug = require('debug')('mmdb:server'),`
+
   `fs = require('fs'),`
+
   `http = require('http'),`
+
   `https = require('https'),`
+
   `port = normalizePort(process.env.PORT || '3000'),`
+
   `securePort = 443,`
+
   `privateKey  = fs.readFileSync('./etc/ssl/server.key', 'utf8'),`
+
   `certificate = fs.readFileSync('./etc/ssl/server.crt', 'utf8'),`
+
   `ca = fs.readFileSync('./etc/ssl/ca.crt', 'utf8'),`
+
   `options = {`
+
     `key: privateKey,`
+
     `cert: certificate,`
+
     `ca: ca,`
+
     `requestCert: true,`
+
     `rejectUnauthorized: false`
+
   `};`
 
 `app.set('port', port);`
@@ -156,3 +174,6 @@ Generate certs
 `server.on('error', onError);`
 
 `server.on('listening', onListening);`
+
+And launch teh server, currently im only able to get this to work with sudo
+`sudo gulp`
