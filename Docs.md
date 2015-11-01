@@ -123,31 +123,25 @@ Generate certs
 
 `$ openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt`
 
-var server,
-  secureServer,
-  app = require('../mmdb.js'),
-  debug = require('debug')('mmdb:server'),
-  fs = require('fs'),
-  http = require('http'),
-  https = require('https'),
-  port = normalizePort(process.env.PORT || '3000'), //Get port from environment and store in Express.
-  securePort = 443,
-  privateKey  = fs.readFileSync('./etc/ssl/server.key', 'utf8'),
-  certificate = fs.readFileSync('./etc/ssl/server.crt', 'utf8'),
-  ca = fs.readFileSync('./etc/ssl/ca.crt', 'utf8'),
-  options = {
-    // root: __dirname + '/www/',
-    // dotfiles: 'deny',
-    // headers: {
-    //     'x-timestamp': Date.now(),
-    //     'x-sent': true
-    // }
-    key: privateKey,
-    cert: certificate,
-    ca: ca,
-    requestCert: true,
-    rejectUnauthorized: false
-  };
+`var server,`
+  `secureServer,`
+  `app = require('../mmdb.js'),`
+  `debug = require('debug')('mmdb:server'),`
+  `fs = require('fs'),`
+  `http = require('http'),`
+  `https = require('https'),`
+  `port = normalizePort(process.env.PORT || '3000'),`
+  `securePort = 443,`
+  `privateKey  = fs.readFileSync('./etc/ssl/server.key', 'utf8'),`
+  `certificate = fs.readFileSync('./etc/ssl/server.crt', 'utf8'),`
+  `ca = fs.readFileSync('./etc/ssl/ca.crt', 'utf8'),`
+  `options = {`
+    `key: privateKey,`
+    `cert: certificate,`
+    `ca: ca,`
+    `requestCert: true,`
+    `rejectUnauthorized: false`
+  `};`
 
 `app.set('port', port);`
 
