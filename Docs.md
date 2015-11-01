@@ -95,4 +95,22 @@ More info on this later.  Pretty much i think i will set it up as such that you 
 
 More later.  Until then, here's some DRAFT help:
 
-To genearte your certificates you need to follow a wiki.  If you have arch linux, you can use this one.  https://wiki.archlinux.org/index.php/Create_a_Public_Key_Infrastructure_Using_the_easy-rsa_Scripts
+Generate certs
+
+`#create authority`
+`$ cd projects/expressBuilderSite`
+
+`$ openssl genrsa -out ca.key 2048`
+`$ openssl req -new -sha256 -key ca.key -out ca.csr`
+`$ openssl x509 -req -in ca.csr -out ca.crt -signkey ca.key`
+
+`#create server cert`
+`$ openssl genrsa -des3 -out server.key 1024`
+`$ openssl req -new -key server.key -out server.csr`
+
+`#remove pasword`
+`$ cp server.key server.key.org`
+`$ openssl rsa -in server.key.org -out server.key`
+
+`#gen signed cert`
+`$ openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt`
