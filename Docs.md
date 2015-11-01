@@ -99,7 +99,7 @@ Generate certs
 
 * create authority
 
-`$ cd projects/expressBuilderSite`
+`$ cd projects/expressBuilderSite/etc/ssl`
 
 `$ openssl genrsa -out ca.key 2048`
 
