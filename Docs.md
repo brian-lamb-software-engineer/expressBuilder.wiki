@@ -123,7 +123,9 @@ Generate certs
 
 `$ openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt`
 
-`var server,`
+* Adjust your server to run the secure https version
+
+  `var server,`
 
   `secureServer,`
 
@@ -159,7 +161,7 @@ Generate certs
 
     `rejectUnauthorized: false`
 
-  `};`
+`};`
 
 `app.set('port', port);`
 
