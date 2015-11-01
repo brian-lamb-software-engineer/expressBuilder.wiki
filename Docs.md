@@ -9,6 +9,7 @@
 * Customizing Vendors
 * Customizing DBMS
 * Customizing Template Engines
+* HTTPS SSL encrypted server
 
 ***
 
@@ -85,3 +86,13 @@ The live reload feature on this app, by default is hosted on port 35729.  For th
 **Customizing Template Engines:**
 
 * documentation needed here
+
+**HTTPS SSL encrypted server**
+
+adding a few lines to your www server, will get you also an https server, running with an ssl cert, so that you can start running secure connections.  You will need to generate a cert first for this before enabling the server.  You will also need to edit the lines that point to your cert, once you generate and migrate it to the server build dir.  
+
+More info on this later.  Pretty much i think i will set it up as such that you only have to uncomment some lines to enable, and this will use a generic server.  Then some details on how to pull yourself out of that, into your own custom cert will follow.  
+
+More later.  Until then, here's some DRAFT help:
+
+To genearte your certificates you need to follow a wiki.  If you have arch linux, you can use this one.  https://wiki.archlinux.org/index.php/Create_a_Public_Key_Infrastructure_Using_the_easy-rsa_Scripts
