@@ -175,5 +175,6 @@ Generate certs
 
 `server.on('listening', onListening);`
 
-And launch teh server, currently im only able to get this to work with sudo
+And launch the server, currently im only able to get this to work with sudo
+
 `sudo gulp`
