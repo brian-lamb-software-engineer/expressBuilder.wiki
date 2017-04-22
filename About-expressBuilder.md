@@ -43,6 +43,4 @@ a node.js back-end. The middle-ware of this web application is not just static
 templates, it contains an API web service (see controllers), and a CRUD which
 acts on the API layer.  These are there to help fast-track your development,
 as a full-suite.  If you don't need any of these things, they can replaced with 
-what you need with minimal adjustments. 
-
-Want to try using expressBuilder to set your performance stage?
+what you need with minimal adjustments.
