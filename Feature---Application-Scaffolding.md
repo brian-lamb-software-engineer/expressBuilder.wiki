@@ -4,4 +4,4 @@ It is scaffolded quite simply: `git clone` this repo, run `npm install` in your 
 
 There is 2 built in servers.  One is a standard node express server started like this `./bin/www`, the other is a gulp live server, using livereload started like this `gulp develop`.
     
-This scaffold is extremely scaleable, and is already being shifted to be able to use sql or postgres as well as mongodb.
+This scaffold is extremely scaleable, and is already being shifted to have the option to use SQL or PostgreSQL as well as the default MongoDB.
