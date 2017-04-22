@@ -46,27 +46,15 @@ Note - for a Single Page Application these reoutes can all be pointed to '/' and
 
   * cd to cloned project dir in your terminal
 
-  * install your npm packages, i belive this is to run `npm install` from this project dir.  Some adjustments might be needed here if my brain is as offline as it seems, its really late.
+  * install any needed npm packages, and configure them
 
-  * once you have all teh npm packaes installed, that are listed on the package.json, your good.  they should end up in the project/expressBuilder/node_modules directory, you can now run the purposed application. 
+  * adjust and gulp tasks accordingly.  This is mainly needed if you add any vendors.   
 
-  * Now your in a position to add any new npm modules and adjust the tasks accordingly on the scaffold.  
+   * run `$ gulp compile-vendors`. which will compile in your new vendors. This will move vendors prescribed in the gulp task from your node modules into the vendor dir
 
-  * After editing any vendor tasks, do a build of vendors `$ gulp compile-vendors`.  This will move vendors perscribed in the gulp task from your node modules into the vendor dir
+  * Now do a build from your source files and test your changes `$ gulp build && gulp develop` 
 
-  * Now do a build from your source files and test your changes `$ gulp build && gulp develop`.   
-
-  * When you are satisfied with your changes, your are ready to version your readjusted scaffold, which becomes the base for your new custom app.
-
-    * Before you commit you might need an adjustment to your .gitignore file as well.  Then you want to stash changes you made to the expressBuilder master branch `$ git stash save newExpressApp initial changes`, verify your branch is now clean `$ git status`, create a new branch for your changes `$ git checkout -b newExpressApp`, pop the stash, `$ git stash pop`, then add and commit your changes as your version 1 
-
-  `$ git add. 
-   $ git commit -m "
-   initial commit of my newExpressApp
-   -changelog:
-   -change1
-   -change2"` 
-
+  * alternatively to the two steps above, you can just run `$ gulp` which does them all.
 
 **Live Reload:**
 
@@ -75,7 +63,7 @@ The live reload feature on this app, by default is hosted on port 35729.  For th
 
 **Customizing Vendors:**
 
-* Vendors are considered to be the 3rd party open source modules that are added in by npm into your node_modules folder, but arent tye type that are JS modules and directly required as such.  These can also be not only for JS, but other types of files as well, such as for css, fonts, etc..  These vendors can then be processed by your tasker.  Look to the compile-vendors task to see examples of how to process them.  The destination should always be somewhere in the `paths.vendor` directory.  
+* Vendors are considered to be the 3rd party open source modules that are added in by npm into your node_modules folder, but aren't the type that are JS modules that are directly required as such.  Also, its wise to note that these vendor additions are not only for JS modules, but other types of files as well, such as for CSS, fonts, etc..  All of these vendors, one added to the gulp vendor tasks, can then be processed by your tasker.  Look to the compile-vendors task to see examples of how to process them.  The destination should always be somewhere in the `paths.vendor` directory.  
 
 
 **Customizing DBMS:**
