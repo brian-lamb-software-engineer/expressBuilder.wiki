@@ -20,7 +20,7 @@
 
 **Launching / Load in Browser:**
 
-* see launching [here](https://github.com/wolfdogg/expressBuilder/blob/master/README.md) 
+* see Bootstrapping [here](https://github.com/wolfdogg/expressBuilder/blob/master/README.md) 
 
 * Currently, the application is set to host its HTTP server on port 3003.  This means that you want to access the ip of the server, followed by the port number.  If you are developing all from on your local machine, it will he `http://localhost:3000 `or `http://127.0.0.1:3000`.  If your terminal to which your controlling this server is not on the local machine, then if you want to access the server from the local machine, you will need to use the ip address of the server, e.g. `http://10.1.4.234:3000`.  
 
