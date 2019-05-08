@@ -5,7 +5,7 @@ To bounce an iptables rule like this
 
 Now you can load your pages without having to append the port number at the end. (e.g. http://127.0.0.1 without the :3000)
 
-If you run into problems, you can reset your iptables (at your own peril) like this on Arch
+If you run into problems, you can reset your iptables (at your own peril) like this
 
 `iptables -F`
 
