@@ -2,6 +2,7 @@ If you want to host your services on port 80, linux normally requires elevated p
 
 To bounce an iptables rule like this
     ` iptables -t nat -I OUTPUT -p tcp -d 127.0.0.1 --dport 80 -j REDIRECT --to-ports 3000`
+Adjust the `3000` port above to whatever port you are actually using. 
 
 Now you can load your pages without having to append the port number at the end. (e.g. http://127.0.0.1 without the `:3000` (or `:3003`, etc..))
 
