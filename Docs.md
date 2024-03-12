@@ -46,7 +46,7 @@ Note - for a Single Page Application these routes can all be pointed to '/' and 
 
   * cd to cloned project dir in your terminal
 
-  * ensure you have `npm` installed.  See here for ways to do that using `nvm` https://github.com/nvm-sh/nvm
+  * ensure you have `npm` installed.  See [here](https://github.com/nvm-sh/nvm) for ways to do that using the recommended `nvm`  or [here](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) for more npm install methods and info.
 
   * install any needed npm packages, and configure them
 
