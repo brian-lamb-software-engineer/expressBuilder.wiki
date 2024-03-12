@@ -12,7 +12,7 @@ scalability!
 
 expressBuilder is a toolkit which will help achieve a very rapid web
 application infrastructure which is both scalable and immediately usable. It's
-greatest use case is that is it for using using as the ground-level engineering
+greatest use case is that is it for using as the ground-level engineering
 scaffold for a new product. Its greatest feature is the Live Reload / Nodemon 
 (node monitor) automatic watch capability.    
 
