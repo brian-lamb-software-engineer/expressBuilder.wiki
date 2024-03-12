@@ -1,6 +1,6 @@
 This application features live reload. This has been revolutionary to me.  I can never seem to get a good working auto refresh setup working.  I have tried many.  This one works almost flawlessly. 
 
-There is adjustment needed to the watch task so that when a user saves the first time, the page reliable refreshes.  Sometimes it takes a 2nd save before the reload fires. 
+There is adjustment needed to the watch task so that when a user saves the first time, the page reliably refreshes.  Sometimes it takes a 2nd save before the reload fires. 
 
 I cant seem to understand why someone would want to use this with a browser plugin.  i couldnt get that to work either anyway, but i much prefer this setup, no plugins, any and all browsers simutaneously, vs only browsers that have working plugins. 
 
