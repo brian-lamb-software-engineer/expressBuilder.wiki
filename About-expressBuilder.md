@@ -32,7 +32,7 @@ client-side view template (e.g. script / src tag).
 
 Measures have been taken to avoid having to use bower, grunt, and the like in
 order to keep things simple.  For example, at the time of this writing, the
-bootstrap-sass docs doesn't yet have documented a way to implement this straight
+bootstrap-sass docs didn't yet have documented a way to implement this straight
 into gulp, and others who have, used bower. This would be pointless to add
 bower simply to get npm modules into a directory.  The vendor specific Gulp 
 tasks will guide you on how to accomplish this.
